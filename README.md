@@ -43,6 +43,7 @@
 - [Call4Agents](https://github.com/salahmakboul/call4agents) - Makes approved Pydantic AI tool calls safe to retry: a crash or resume does not run them twice, and an approval only runs the exact call the person saw.
 - [LLMSlim](https://github.com/Thanatos9404/llmslim) - Token-budget history processor for Pydantic AI agents: `llmslim_history_processor` plugs into `ProcessHistory` and compresses older text and tool output locally with no model call, keeping tool calls paired with their returns.
 - [tradefloor](https://github.com/simoncoombes/tradefloor) - Simulated stock market for testing trading agents. Its `PydanticAIAdapter` runs a Pydantic AI agent inside a market where its orders move prices, scores it across many markets, and records the model's answers so the run replays without an API key.
+- [PlumbCheck](https://github.com/stepan4002/plumbcheck) - Regression tests for what Pydantic AI agents do with tools. `replay_tools(tools, client)` answers every tool call from fixtures in a JSON contract and fails the run on a wrong argument, a forbidden or unapproved call, or an obeyed prompt injection, with zero live tool calls. Verified in CI with `Agent.run_sync` and `FunctionModel`.
 
 ## Templates & Boilerplates
 
