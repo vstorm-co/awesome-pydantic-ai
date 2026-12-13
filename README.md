@@ -57,6 +57,7 @@
 - [Add live web search to a Pydantic AI agent](https://superhighway.walls.sh/guides/web-search-pydantic-ai) - Guide to adding live web search via MCPServerStdio (x402 pay-per-call wallet) or @agent.tool_plain REST tools with a free API key. Covers all five tools: web_search, news_search, image_search, scrape, research.
 - [jev-research-pipeline](https://github.com/shimo4228/jev-research-pipeline) - Daily research-monitoring pipeline that uses Pydantic AI's native typesafe: model (TypeSafe Jev) for per-question source screening and a Qwen model through the Alibaba provider for report prose, with OpenTelemetry tracing.
 - [AI Agents with PydanticAI](https://ai-courses.org/courses/pydantic-ai) - Free eight-lesson Python course on tools, multi-agent patterns, memory, testing and deployment, with downloadable MIT-licensed examples.
+- [Eval Coverage Check](https://github.com/hermes-labs-ai/eval-coverage-check#which-cases-did-both-pydantic-evals-runs-score) - Reproduce how two Pydantic Evals runs can each score three of four cases yet share only two scored cases.
 
 ## Observability
 
