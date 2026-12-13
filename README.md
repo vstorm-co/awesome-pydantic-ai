@@ -47,6 +47,7 @@
 ## Templates & Boilerplates
 
 - [full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template) - Production-ready project generator for AI/LLM applications. Combines FastAPI backend with Next.js 15 frontend, WebSocket streaming, JWT auth, multiple database options, and 20+ enterprise integrations.
+- [Y-Point](https://github.com/ExileLine/y-point) - Lightweight, self-hosted multi-agent collaborative platform combining FastAPI, PydanticAI, AG-UI SSE streaming, OpenSandbox script isolation, pgvector hybrid retrieval, Vision OCR, Anthropic Skills, and built-in analytics.
 
 ## Examples & Tutorials
 
