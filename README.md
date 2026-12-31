@@ -48,6 +48,8 @@
 
 - [full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template) - Production-ready project generator for AI/LLM applications. Combines FastAPI backend with Next.js 15 frontend, WebSocket streaming, JWT auth, multiple database options, and 20+ enterprise integrations.
 
+- [suprsonic-mcp-cookbook (PydanticAI Starter)](https://github.com/founden-bot/suprsonic-mcp-cookbook/tree/main/starters/pydantic-ai) - Ready-to-run PydanticAI starter combining typed `BaseModel` structured outputs with Suprsonic's hosted Streamable HTTP MCP server (29 live web search, Markdown scraping, B2B company/email enrichment, video, and voice tools on one API key).
+
 ## Examples & Tutorials
 
 - [pydantic-ai-examples](https://github.com/vstorm-co/pydantic-ai-examples) - Curated collection of examples demonstrating Pydantic AI usage including direct model requests, sentiment classification, dynamic classification, local models with Ollama, and conversation history management.
